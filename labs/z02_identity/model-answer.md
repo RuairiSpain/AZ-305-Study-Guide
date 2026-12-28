@@ -1,0 +1,3 @@
+- Password hash sync, Conditional Access with MFA, two break-glass accounts.
+- Partners: B2B with entitlement management and access reviews. Customers: External ID.
+- PIM for admin roles. Federation for the pipeline. Managed identities for VM jobs.

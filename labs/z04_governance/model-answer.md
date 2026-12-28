@@ -1,0 +1,3 @@
+- Platform (identity, management, connectivity), Landing zones (corp, online), Sandbox, Decommissioned.
+- One subscription per workload per environment. Do not mirror the org chart.
+- Allowed locations and required tags high up. Deny public IPs under corp. Budgets on sandbox.

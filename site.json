@@ -1,0 +1,20 @@
+{
+ "title": "AZ-305 study guide",
+ "heading": "AZ-305: Designing Microsoft Azure Infrastructure Solutions",
+ "desc": "Advanced study guide for Microsoft exam AZ-305: design decisions, diagrams, traps, scenarios, case studies, labs, quizzes and a practice exam.",
+ "take": [
+  11,
+  8,
+  6,
+  13,
+  2
+ ],
+ "trees": {
+  "compute": "Which compute?",
+  "data": "Which data store?",
+  "balance": "Which load balancer?",
+  "message": "Which messaging service?"
+ },
+ "intro": "<p>Every objective in the four domains, then three case studies. Skills measured as of April 17, 2026. Passing score 700. <a href=\"https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/az-305\">Official study guide</a>.</p><p>AZ-305 tests design judgement. In each question find the <b>constraint</b> (cost, effort, recovery target, compliance, latency), then pick the simplest design that meets it.</p><ul><li>The expert certification also requires Azure Administrator Associate (AZ-104).</li><li>Labs: <a href=\"az305-labs.zip\">download the zip</a> or <a href=\"https://github.com/RuairiSpain/AZ-305-Study-Guide/tree/main/labs\">browse them on GitHub</a>.</li><li>More case studies: <a href=\"https://microsoftlearning.github.io/AZ-305-DesigningMicrosoftAzureInfrastructureSolutions/\">Microsoft Learning AZ-305 case studies</a>.</li></ul>",
+ "notes": "<blockquote><b>About this guide.</b> Objectives follow Microsoft's official study guide as retrieved in December 2026. It can change, so check it before you book. Case studies here are invented. Python labs were run. Bicep and shell files were not deployed. Check limits, SLAs and tier features before real design work. It is a revision guide, not a full course or an exam dump.</blockquote>"
+}

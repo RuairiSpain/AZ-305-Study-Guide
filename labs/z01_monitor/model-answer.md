@@ -1,0 +1,4 @@
+- One central workspace unless residency forces more. Resource-context access for teams.
+- Diagnostic settings by deployIfNotExists policy at a management group.
+- Long-term retention or immutable storage for sign-in and audit data. Event Hubs for the SIEM.
+- Workspace-based Application Insights. Action groups per team. Service Health alerts.

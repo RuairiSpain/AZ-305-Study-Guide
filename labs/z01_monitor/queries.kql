@@ -1,0 +1,10 @@
+// Who deleted resources in the last day?
+AzureActivity
+| where TimeGenerated > ago(1d) and OperationNameValue endswith "DELETE" and ActivityStatusValue == "Success"
+| project TimeGenerated, Caller, OperationNameValue, _ResourceId
+
+// Failed sign-ins by user
+SigninLogs
+| where TimeGenerated > ago(1d) and ResultType != "0"
+| summarize failures = count() by UserPrincipalName
+| top 10 by failures
